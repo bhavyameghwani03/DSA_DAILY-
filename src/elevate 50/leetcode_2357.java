@@ -1,6 +1,6 @@
 import java.util.HashSet;
 
-class Solution7 {
+class Solution8 {
     public  static int minimumOperations(int[] nums) {
         HashSet<Integer> set = new HashSet<>();
         for(int num : nums){
