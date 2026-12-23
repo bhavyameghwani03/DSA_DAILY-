@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class finding_dispear_number {
-    public  static List<Integer> findDisappearedNumbers(int[] nums) {
+    public static  List<Integer> findDisappearedNumbers(int[] nums) {
         List<Integer> list = new ArrayList<>();
         int n = nums.length;
         int i = 0;
